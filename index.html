@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ruang Belajar — Bangun Ruang | LMS Matematika</title>
+  <meta name="description" content="LMS ringkas Matematika bangun ruang: materi, video, kuis, absensi, dan game.">
+  <meta name="theme-color" content="#4f46e5">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-6v-6h-4v6H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></symbol>
+    <symbol id="i-quiz" viewBox="0 0 24 24"><path d="M9 9a3 3 0 1 1 4.6 2.5c-.9.6-1.6 1.2-1.6 2.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="18" r="1.4" fill="currentColor"/><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5 9 18 20 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 19V5M4 19h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M8 16v-4M12.5 16V8M17 16v-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-game" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="11" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10v4M6 12h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="11" r="1.2" fill="currentColor"/><circle cx="18.2" cy="13.4" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M14 4h5v16h-5M10 8l-4 4 4 4M6 12h9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" fill="currentColor"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  </svg>
+
+  <!-- ============ LOGIN ============ -->
+  <section class="screen screen-login" id="screenLogin">
+    <div class="login-wrap">
+      <div class="login-hero">
+        <span class="eyebrow">LMS Matematika · Kelas 8</span>
+        <h1>Ruang<br><em>Belajar</em></h1>
+        <p class="lead">Satu tempat untuk materi bangun ruang, video, kuis, absensi, dan game rumus.</p>
+        <ul class="login-facts">
+          <li><b>7</b> bangun ruang</li>
+          <li><b>9</b> soal kuis</li>
+          <li><b>1</b> game rumus</li>
+        </ul>
+        <div class="login-art" aria-hidden="true" id="loginArt"></div>
+      </div>
+
+      <form class="login-card" id="loginForm" autocomplete="off">
+        <h2>Masuk kelas</h2>
+        <p class="muted">Profil disimpan di perangkat ini. Tidak perlu kata sandi.</p>
+        <label>Nama lengkap
+          <input id="inputName" name="name" type="text" required maxlength="40" placeholder="Contoh: Aisyah Putri">
+        </label>
+        <div class="field-row">
+          <label>Kelas
+            <input id="inputClass" name="class" type="text" maxlength="12" placeholder="8A">
+          </label>
+          <label>Sekolah
+            <input id="inputSchool" name="school" type="text" maxlength="40" placeholder="SMP Negeri 1">
+          </label>
+        </div>
+        <button class="btn btn-primary btn-block" type="submit">Mulai belajar <svg><use href="#i-arrow"/></svg></button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ APP ============ -->
+  <div class="app" id="appShell" hidden>
+    <header class="topbar">
+      <a class="brand" href="#beranda" data-nav="beranda">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M16 4 28 10v12L16 28 4 22V10z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M4 10l12 6 12-6M16 16v12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="brand-text">Ruang Belajar<small>Bangun Ruang · Matematika</small></span>
+      </a>
+      <div class="topbar-right">
+        <span class="xp-chip" id="xpChip" title="Poin belajar"><svg><use href="#i-star"/></svg><b id="xpValue">0</b> XP</span>
+        <button class="avatar" id="btnProfile" type="button" aria-label="Profil"><span id="avatarInitial">A</span></button>
+      </div>
+    </header>
+
+    <div class="shell">
+      <nav class="sidenav" id="sidenav" aria-label="Navigasi utama">
+        <a href="#beranda" data-nav="beranda"><svg><use href="#i-home"/></svg><span>Beranda</span></a>
+        <a href="#materi" data-nav="materi"><svg><use href="#i-book"/></svg><span>Materi</span></a>
+        <a href="#video" data-nav="video"><svg><use href="#i-play"/></svg><span>Video</span></a>
+        <a href="#kuis" data-nav="kuis"><svg><use href="#i-quiz"/></svg><span>Kuis</span></a>
+        <a href="#progres" data-nav="progres"><svg><use href="#i-chart"/></svg><span>Progres</span></a>
+        <a href="#absensi" data-nav="absensi"><svg><use href="#i-check"/></svg><span>Absensi</span></a>
+        <a href="#game" data-nav="game"><svg><use href="#i-game"/></svg><span>Game</span></a>
+        <button class="sidenav-out" id="btnLogout" type="button"><svg><use href="#i-out"/></svg><span>Keluar</span></button>
+      </nav>
+
+      <main id="view" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
