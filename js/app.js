@@ -287,50 +287,52 @@
   }
 
   /* ---------------- illustrations ---------------- */
+  const INK = "#111111";
   const SHAPE_ART = {
     kubus: `<svg viewBox="0 0 160 160" role="img" aria-label="Kubus">
-      <polygon points="80,78 140,46 140,112 80,144" fill="#4338ca"/>
-      <polygon points="20,46 80,78 80,144 20,112" fill="#5b4be6"/>
-      <polygon points="80,14 140,46 80,78 20,46" fill="#a79cff"/>
+      <polygon points="80,78 140,46 140,112 80,144" fill="#6A7BB4" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
+      <polygon points="20,46 80,78 80,144 20,112" fill="#FF71CE" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
+      <polygon points="80,14 140,46 80,78 20,46" fill="#FFCE5C" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
     </svg>`,
     balok: `<svg viewBox="0 0 160 160" role="img" aria-label="Balok">
-      <polygon points="60,74 150,54 150,112 60,132" fill="#4338ca"/>
-      <polygon points="30,44 60,74 60,132 30,102" fill="#5b4be6"/>
-      <polygon points="30,44 120,24 150,54 60,74" fill="#a79cff"/>
+      <polygon points="60,74 150,54 150,112 60,132" fill="#6A7BB4" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
+      <polygon points="30,44 60,74 60,132 30,102" fill="#FF71CE" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
+      <polygon points="30,44 120,24 150,54 60,74" fill="#FFCE5C" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
     </svg>`,
     prisma: `<svg viewBox="0 0 160 160" role="img" aria-label="Prisma segitiga">
-      <polygon points="30,132 118,132 148,110 60,110" fill="#4338ca"/>
-      <polygon points="74,42 104,20 148,110 118,132" fill="#a79cff"/>
-      <polygon points="30,132 74,42 118,132" fill="#5b4be6"/>
+      <polygon points="30,132 118,132 148,110 60,110" fill="#6A7BB4" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
+      <polygon points="74,42 104,20 148,110 118,132" fill="#86CCCA" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
+      <polygon points="30,132 74,42 118,132" fill="#FF71CE" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
     </svg>`,
     limas: `<svg viewBox="0 0 160 160" role="img" aria-label="Limas persegi">
-      <polygon points="80,14 140,92 80,122" fill="#4338ca"/>
-      <polygon points="80,14 20,92 80,122" fill="#5b4be6"/>
-      <polygon points="80,14 20,92 80,62 140,92" fill="none" stroke="#a79cff" stroke-width="2" stroke-dasharray="4 4" opacity=".8"/>
+      <polygon points="20,92 80,62 140,92 80,122" fill="#FFCE5C" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
+      <polygon points="80,14 140,92 80,122" fill="#6A7BB4" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
+      <polygon points="80,14 20,92 80,122" fill="#FF71CE" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
     </svg>`,
     tabung: `<svg viewBox="0 0 160 160" role="img" aria-label="Tabung">
-      <path d="M34 46v70a46 16 0 0 0 92 0V46z" fill="#5b4be6"/>
-      <ellipse cx="80" cy="46" rx="46" ry="16" fill="#a79cff"/>
+      <path d="M34 46v70a46 16 0 0 0 92 0V46z" fill="#6A7BB4" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
+      <ellipse cx="80" cy="46" rx="46" ry="16" fill="#FFCE5C" stroke="${INK}" stroke-width="4"/>
     </svg>`,
     kerucut: `<svg viewBox="0 0 160 160" role="img" aria-label="Kerucut">
-      <path d="M80 18 34 122a46 14 0 0 0 92 0z" fill="#5b4be6"/>
-      <path d="M80 18 34 122a46 14 0 0 0 30 12z" fill="#7c6cff" opacity=".55"/>
+      <ellipse cx="80" cy="122" rx="46" ry="16" fill="#86CCCA" stroke="${INK}" stroke-width="4"/>
+      <path d="M80 18 34 122a46 14 0 0 0 92 0z" fill="#FF71CE" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M80 18 34 122a46 14 0 0 0 24 13z" fill="#FFCE5C" opacity=".85"/>
     </svg>`,
     bola: `<svg viewBox="0 0 160 160" role="img" aria-label="Bola">
-      <circle cx="80" cy="80" r="56" fill="#5b4be6"/>
-      <ellipse cx="80" cy="80" rx="56" ry="20" fill="none" stroke="#a79cff" stroke-width="2" stroke-dasharray="4 4" opacity=".7"/>
-      <circle cx="62" cy="56" r="16" fill="#a79cff" opacity=".55"/>
+      <circle cx="80" cy="80" r="56" fill="#4ECDC4" stroke="${INK}" stroke-width="4"/>
+      <ellipse cx="80" cy="80" rx="56" ry="20" fill="none" stroke="${INK}" stroke-width="4" stroke-dasharray="6 6"/>
+      <circle cx="62" cy="56" r="16" fill="#FF71CE" stroke="${INK}" stroke-width="4"/>
     </svg>`
   };
 
   function heroArt() {
     return `<svg viewBox="0 0 260 200" aria-hidden="true">
-      <polygon points="120,36 214,84 120,132 26,84" fill="#a79cff" opacity=".9"/>
-      <polygon points="26,84 120,132 120,196 26,148" fill="#6d5cf0"/>
-      <polygon points="120,132 214,84 214,148 120,196" fill="#4f3fd8"/>
-      <circle cx="222" cy="44" r="26" fill="#ffd166"/>
-      <path d="M206 128 236 168 214 172 190 134z" fill="#0d9488" opacity=".85"/>
-      <circle cx="44" cy="34" r="9" fill="#fff" opacity=".55"/>
+      <polygon points="120,36 214,84 120,132 26,84" fill="#FFCE5C" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
+      <polygon points="26,84 120,132 120,196 26,148" fill="#6A7BB4" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
+      <polygon points="120,132 214,84 214,148 120,196" fill="#4ECDC4" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="226" cy="38" r="20" fill="#FF6B6B" stroke="${INK}" stroke-width="4"/>
+      <polygon points="6,196 46,196 26,160" fill="#86CCCA" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M168 18c10-12 20 2 30-4s20-12 30-2 20 10 30 2" fill="none" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>
     </svg>`;
   }
 
@@ -390,7 +392,7 @@
 
     view.innerHTML = `
       <section class="hero">
-        <span class="eyebrow" style="color:#c7c2ff">Selamat datang kembali</span>
+        <span class="eyebrow">Selamat datang kembali</span>
         <h2>Halo, ${esc(p.name.split(" ")[0])}.</h2>
         <p>${next ? `Langkah berikutnya: <b>${esc(next.label)}</b>. Progres keseluruhan ${pct}%.` : "Semua tahap selesai — progres 100%. Kuis dan game bisa diulang kapan saja."}</p>
         <div class="hero-actions">

@@ -54,11 +54,12 @@ lms-bangun-ruang/
 ├── README.md
 ├── css/style.css
 ├── js/app.js
-└── assets/fonts/baloo2-latin.woff2
+└── assets/fonts/jost-latin.woff2
 ```
 
 ## Catatan teknis
 
+- Tampilan memakai gaya Memphis: palet pink, kuning, teal, periwinkle, coral, dan aqua; kartu miring dengan bayangan offset; font Jost dimuat lokal dari `assets/fonts`.
 - Navigasi hash: `#beranda`, `#materi`, `#video`, `#kuis`, `#progres`, `#absensi`, `#game`.
 - Data disimpan di `localStorage` kunci `lms-br-v1`: profil, XP, materi dibaca, nilai per kuis (`stageQuiz`), skor game, absensi, dan preferensi mode simulasi.
 - Kode absensi diturunkan dari tanggal dan periode 90 detik; kode periode sebelumnya masih diterima.
